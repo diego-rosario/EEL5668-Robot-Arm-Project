@@ -2,6 +2,8 @@
 
 For the required workflow and submissions, use the [student guide](../STUDENT_GUIDE.md). This page explains the interface and resolves common setup problems.
 
+# [LINK TO DEMO VIDEOS:](https://drive.google.com/drive/folders/1_M6KWvxesMCDJNaErTMlebFzSwhu2gut?usp=sharing) 
+
 ## Beginner setup, terminal and COM port
 
 ### Fork and clone a writable student copy
