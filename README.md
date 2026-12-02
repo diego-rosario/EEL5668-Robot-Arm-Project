@@ -2,6 +2,8 @@
 
 For the required workflow and submissions, use the [student guide](../STUDENT_GUIDE.md). This page explains the interface and resolves common setup problems.
 
+This is a student branch of the existing repository linked further below. The only code modification is for the miniarm_controlc.py file to update the serial port to correspond to the Arduino, as well as the calibration file name call. 
+
 # [LINK TO DEMO VIDEOS:](https://drive.google.com/drive/folders/1_M6KWvxesMCDJNaErTMlebFzSwhu2gut?usp=sharing) 
 
 ## Beginner setup, terminal and COM port
